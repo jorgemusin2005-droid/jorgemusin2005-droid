@@ -1,0 +1,82 @@
+name: Verify GHCR README examples
+on:
+  push:
+    branches: ['verify/ghcr-v1-0-0-readmes']
+permissions: {}
+jobs:
+  ai-soc-triage-engine:
+    name: ai-soc-triage-engine
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Pull and run the README example
+        shell: bash
+        run: |
+          docker pull ghcr.io/jorgemusin2005-droid/ai-soc-triage-engine:v1.0.0
+          docker image inspect --format '{{json .RepoDigests}}' ghcr.io/jorgemusin2005-droid/ai-soc-triage-engine:v1.0.0 |
+            python3 -c 'import json, sys; assert "ghcr.io/jorgemusin2005-droid/ai-soc-triage-engine@sha256:0dec43ac8d75ce7fe122a0a212a51984206cfa73756f77e05a2654ef1d38f1a1" in json.load(sys.stdin)'
+          status=0
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges ghcr.io/jorgemusin2005-droid/ai-soc-triage-engine:v1.0.0 > "$RUNNER_TEMP/ghcr-demo.out" || status=$?
+          cat "$RUNNER_TEMP/ghcr-demo.out"
+          test "$status" -eq 0
+          python3 - "$RUNNER_TEMP/ghcr-demo.out" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          stdout = Path(sys.argv[1]).read_text(encoding="utf-8")
+          assert [json.loads(line)["action"] for line in stdout.splitlines()] == [
+              "contained_in_simulator", "contained_in_simulator", "observe", "observe",
+          ]
+          PY
+  hardened-mlops-pipeline:
+    name: hardened-mlops-pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Pull and run the README example
+        shell: bash
+        run: |
+          docker pull ghcr.io/jorgemusin2005-droid/hardened-mlops-pipeline:v1.0.0
+          docker image inspect --format '{{json .RepoDigests}}' ghcr.io/jorgemusin2005-droid/hardened-mlops-pipeline:v1.0.0 |
+            python3 -c 'import json, sys; assert "ghcr.io/jorgemusin2005-droid/hardened-mlops-pipeline@sha256:6caaa984a05d8c42d5217eb512174db079b0a49a851b01719e22efe392c8fa0e" in json.load(sys.stdin)'
+          status=0
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges ghcr.io/jorgemusin2005-droid/hardened-mlops-pipeline:v1.0.0 --input examples/clean.jsonl > "$RUNNER_TEMP/ghcr-demo.out" || status=$?
+          cat "$RUNNER_TEMP/ghcr-demo.out"
+          test "$status" -eq 0
+          python3 - "$RUNNER_TEMP/ghcr-demo.out" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          stdout = Path(sys.argv[1]).read_text(encoding="utf-8")
+          lines = [json.loads(line) for line in stdout.splitlines()]
+          assert len(lines) == 2 and "probability" in lines[0]
+          assert lines[1] == {"scored": 1, "rejected": 0}
+          PY
+  automated-infra-auditor:
+    name: automated-infra-auditor
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Pull and run the README example
+        shell: bash
+        run: |
+          docker pull ghcr.io/jorgemusin2005-droid/automated-infra-auditor:v1.0.0
+          docker image inspect --format '{{json .RepoDigests}}' ghcr.io/jorgemusin2005-droid/automated-infra-auditor:v1.0.0 |
+            python3 -c 'import json, sys; assert "ghcr.io/jorgemusin2005-droid/automated-infra-auditor@sha256:d3ae18c1c87beac9b90b23aad959a27f54d69dead04d357dfb9292a4c7399669" in json.load(sys.stdin)'
+          status=0
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges ghcr.io/jorgemusin2005-droid/automated-infra-auditor:v1.0.0 --format markdown > "$RUNNER_TEMP/ghcr-demo.out" || status=$?
+          cat "$RUNNER_TEMP/ghcr-demo.out"
+          test "$status" -eq 1
+          python3 - "$RUNNER_TEMP/ghcr-demo.out" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          stdout = Path(sys.argv[1]).read_text(encoding="utf-8")
+          lines = stdout.splitlines()
+          assert lines[0] == "| Target | Control | Status |"
+          assert sum(line.endswith("| pass |") for line in lines[2:]) == 5
+          assert sum(line.endswith("| fail |") for line in lines[2:]) == 1
+          PY
