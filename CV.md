@@ -1,0 +1,37 @@
+# Jorge Pérez del Rey
+
+**Junior DevOps / Cloud & Systems** · Guadalajara, Spain
+
+[Email](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/) · [GitHub](https://github.com/jorgemusin2005-droid)
+
+## Experience
+
+### Cloud & Software Developer · Overelec
+**February–May 2026**
+
+- Developed backend features and REST APIs, optimised SQL queries and used Git and GitHub for team development.
+- Worked on financial workflows with PHP, Laravel and MySQL. Used Docker to standardise development environments.
+
+### IT Systems & Support Technician Intern · Kualum Technologies
+**March–June 2025**
+
+- Provided L1 and L2 support and administered systems in corporate environments.
+- Deployed and maintained TCP/IP networks and local equipment.
+
+## Projects
+
+- **[Docker Compose Task Manager](https://github.com/jorgemusin2005-droid/docker-compose-task-manager)** · Five services, an Nginx reverse proxy, health checks and integration tests through the proxy.
+- **[Infrastructure auditor](https://github.com/jorgemusin2005-droid/automated-infra-auditor)** · Python CLI for checking Linux and Docker configuration evidence and generating JSON or Markdown reports.
+- **[ERP walkthrough](https://github.com/jorgemusin2005-droid/erp-obras-demo)** · Four screenshots with synthetic project budgets, supplier invoices, costs and payments.
+
+## Education
+
+- **Professional Master’s in Cybersecurity Management, Ethical Hacking and Offensive Security** · EIP International Business School · Nov 2026–present
+- **Specialisation Programme in Artificial Intelligence and Big Data** · IES Arcipreste de Hita · 2025–2026
+- **Higher Technician Diploma in Network Systems Administration (ASIR)** · IES Brianda de Mendoza · 2023–2025
+
+## Skills and languages
+
+- **Systems** · Linux, Windows Server, TCP/IP, virtualisation, Docker Compose, Nginx
+- **Development and delivery** · Python, SQL, REST APIs, Git, GitHub Actions
+- **Languages** · Spanish (native), English (B1)

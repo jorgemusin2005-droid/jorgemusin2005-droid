@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="340" viewBox="0 0 1440 340" role="img" aria-labelledby="title">
+  <title id="title">Jorge Pérez del Rey · Junior DevOps / Cloud and Systems</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.35"><stop stop-color="#08152b"/><stop offset="1" stop-color="#123456"/></linearGradient>
+    <linearGradient id="top" x1="0" x2=".95" y1="0" y2=".6"><stop stop-color="#3283fe"/><stop offset="1" stop-color="#58e1ec"/></linearGradient>
+    <linearGradient id="side"><stop stop-color="#1257bf"/><stop offset="1" stop-color="#2488cd"/></linearGradient>
+    <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#48779c" stroke-opacity=".22"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white"/></linearGradient>
+    <mask id="f"><rect x="630" width="810" height="340" fill="url(#fade)"/></mask>
+    <g id="server" stroke-linejoin="round" stroke-width="2">
+      <path d="M0 0l132-66 132 66-132 66Z" fill="#204b83" stroke="#63c7fe"/>
+      <path d="M0 0l132 66v36L0 36Z" fill="#123774" stroke="#55a0ff"/>
+      <path d="M132 66l132-66v36l-132 66Z" fill="url(#side)" stroke="#59c8ed"/>
+      <g fill="#72efdf"><circle cx="23" cy="29" r="4"/><circle cx="38" cy="36.5" r="4"/></g>
+      <path d="M166 67l76-38" stroke="#9cdaf6" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="1440" height="340" rx="24" fill="url(#sky)"/>
+  <rect x="630" width="810" height="340" rx="24" fill="url(#grid)" mask="url(#f)"/>
+  <g stroke="#4d91be" stroke-width="2.5" fill="none"><path d="M779 251l118-59 81 40 77-39M1190 211l107 53 130-65M1210 112l128-64 75 37M917 47l113 56"/></g>
+  <g fill="#69e1de" stroke="#164966" stroke-width="5"><circle cx="779" cy="251" r="9"/><circle cx="897" cy="192" r="9"/><circle cx="1297" cy="264" r="9"/><circle cx="1338" cy="48" r="9"/><circle cx="917" cy="47" r="9"/></g>
+  <use href="#server" x="976" y="195"/><use href="#server" x="976" y="148"/><use href="#server" x="976" y="101"/>
+  <path d="M976 101l132-66 132 66-132 66Z" fill="url(#top)" stroke="#abf7ff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1065 82l38 19-38 19M1115 114l35 17" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="69" y="91" fill="#74e2e3" font-family="Consolas,monospace" font-size="24" letter-spacing="3.1">JUNIOR DEVOPS / CLOUD &amp; SYSTEMS</text>
+    <text x="64" y="189" fill="white" font-weight="700" font-size="80" letter-spacing="-2.8">Jorge Pérez del Rey</text>
+    <text x="69" y="259" fill="#d0e4fc" font-size="32">Linux  ·  Docker  ·  Python  ·  GitHub Actions</text>
+  </g>
+</svg>

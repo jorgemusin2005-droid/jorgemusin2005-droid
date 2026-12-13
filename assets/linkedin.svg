@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="35" viewBox="0 0 110 35">
+  <title>LinkedIn</title>
+  <rect width="110" height="35" rx="7" fill="#0a66c2"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g ><text x="12" y="23" font-size="19" font-weight="700" fill="#ffffff">in</text></g>
+    <text x="38" y="22.5" font-size="14" font-weight="600" fill="white">LinkedIn</text>
+  </g>
+</svg>

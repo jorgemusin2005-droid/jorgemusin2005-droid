@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="35" viewBox="0 0 108 35">
+  <title>View CV</title>
+  <rect width="108" height="35" rx="7" fill="#103459"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g fill="none" stroke="#7ee9ea" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M14 9h8l5 5v12H14zM22 9v5h5M17 18h7M17 21h5"/></g>
+    <text x="38" y="22.5" font-size="14" font-weight="600" fill="white">View CV</text>
+  </g>
+</svg>
