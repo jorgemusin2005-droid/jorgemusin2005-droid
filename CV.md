@@ -2,7 +2,7 @@
 
 **Junior DevOps / Cloud & Systems** · Guadalajara, Spain
 
-[Portfolio](https://jorgemusin2005-droid.github.io/en.html) · [Email](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/) · [GitHub](https://github.com/jorgemusin2005-droid)
+[Portfolio](https://jorgeperezdelrey.github.io/en.html) · [Email](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/) · [GitHub](https://github.com/jorgeperezdelrey)
 
 ## Experience
 
@@ -20,10 +20,10 @@
 
 ## Projects
 
-- **[Terraform + Docker infrastructure](https://github.com/jorgemusin2005-droid/terraform-docker-infrastructure)** · Provisioned five containers on two networks and verified that a second plan proposed no changes. Tested restart persistence with 12 sample tasks.
-- **[Docker Compose Task Manager](https://github.com/jorgemusin2005-droid/docker-compose-task-manager)** · Built a Kanban board and tested safe retries, concurrent edits and cache behaviour through Nginx.
-- **[Infrastructure auditor](https://github.com/jorgemusin2005-droid/automated-infra-auditor)** · Python CLI for checking Linux and Docker configuration evidence and generating JSON or Markdown reports.
-- **[ERP walkthrough](https://github.com/jorgemusin2005-droid/erp-obras-demo)** · Four screenshots with synthetic project budgets, supplier invoices, costs and payments.
+- **[Terraform + Docker infrastructure](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure)** · Deployed five application containers and three monitoring containers. Configured four Prometheus alerts and a Grafana dashboard. Verified that all 12 tasks survived the upgrade.
+- **[Docker Compose Task Manager](https://github.com/jorgeperezdelrey/docker-compose-task-manager)** · Built a Kanban board and tested safe retries, concurrent edits and cache behaviour through Nginx.
+- **[Infrastructure auditor](https://github.com/jorgeperezdelrey/automated-infra-auditor)** · Python CLI for checking Linux and Docker configuration evidence and generating JSON or Markdown reports.
+- **[ERP walkthrough](https://github.com/jorgeperezdelrey/erp-obras-demo)** · Four screenshots with synthetic project budgets, supplier invoices, costs and payments.
 
 ## Education
 
