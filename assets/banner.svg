@@ -25,6 +25,6 @@
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="69" y="91" fill="#74e2e3" font-family="Consolas,monospace" font-size="24" letter-spacing="3.1">JUNIOR DEVOPS / CLOUD &amp; SYSTEMS</text>
     <text x="64" y="189" fill="white" font-weight="700" font-size="80" letter-spacing="-2.8">Jorge Pérez del Rey</text>
-    <text x="69" y="259" fill="#d0e4fc" font-size="32">Linux  ·  Docker  ·  Python  ·  GitHub Actions</text>
+    <text x="69" y="259" fill="#d0e4fc" font-size="28">Linux · Terraform · Docker · Python · GitHub Actions</text>
   </g>
 </svg>

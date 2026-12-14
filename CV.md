@@ -2,7 +2,7 @@
 
 **Junior DevOps / Cloud & Systems** · Guadalajara, Spain
 
-[Email](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/) · [GitHub](https://github.com/jorgemusin2005-droid)
+[Portfolio](https://jorgemusin2005-droid.github.io/en.html) · [Email](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/) · [GitHub](https://github.com/jorgemusin2005-droid)
 
 ## Experience
 
@@ -20,7 +20,8 @@
 
 ## Projects
 
-- **[Docker Compose Task Manager](https://github.com/jorgemusin2005-droid/docker-compose-task-manager)** · Five services, an Nginx reverse proxy, health checks and integration tests through the proxy.
+- **[Terraform + Docker infrastructure](https://github.com/jorgemusin2005-droid/terraform-docker-infrastructure)** · Provisioned five containers on two networks and verified that a second plan proposed no changes. Tested restart persistence with 12 sample tasks.
+- **[Docker Compose Task Manager](https://github.com/jorgemusin2005-droid/docker-compose-task-manager)** · Built a Kanban board and tested safe retries, concurrent edits and cache behaviour through Nginx.
 - **[Infrastructure auditor](https://github.com/jorgemusin2005-droid/automated-infra-auditor)** · Python CLI for checking Linux and Docker configuration evidence and generating JSON or Markdown reports.
 - **[ERP walkthrough](https://github.com/jorgemusin2005-droid/erp-obras-demo)** · Four screenshots with synthetic project budgets, supplier invoices, costs and payments.
 
@@ -33,5 +34,5 @@
 ## Skills and languages
 
 - **Systems** · Linux, Windows Server, TCP/IP, virtualisation, Docker Compose, Nginx
-- **Development and delivery** · Python, SQL, REST APIs, Git, GitHub Actions
+- **Development and delivery** · Terraform, Python, SQL, REST APIs, Git, GitHub Actions
 - **Languages** · Spanish (native), English (B1)
