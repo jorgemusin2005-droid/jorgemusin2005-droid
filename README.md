@@ -1,7 +1,9 @@
-<a href="https://jorgeperezdelrey.github.io/en.html"><picture>
-  <source media="(max-width: 760px)" srcset="assets/banner-compact.svg">
-  <img src="assets/banner.svg" width="100%" alt="Jorge Pérez del Rey · Junior DevOps / Cloud &amp; Systems · Open to work · Guadalajara, Spain · Linux, Docker, Python, GitHub Actions, PostgreSQL and Git">
-</picture></a>
+<p>
+  <a href="https://jorgeperezdelrey.github.io/en.html"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/banner-compact.svg">
+    <img src="assets/banner.svg" width="100%" alt="Jorge Pérez del Rey · Junior DevOps / Cloud &amp; Systems · Open to work · Guadalajara, Spain · Linux, Docker, Python, GitHub Actions, PostgreSQL and Git">
+  </picture></a>
+</p>
 
 I started in IT support and backend development. Now I use Terraform, Docker and Python to automate deployments and test how services recover after an update.
 
@@ -10,15 +12,19 @@ I started in IT support and backend development. Now I use Terraform, Docker and
   <a href="https://www.linkedin.com/in/jorgeperez2523/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:jorgemusin.2005@gmail.com"><img src="assets/email.svg" alt="Email"></a>
 </p>
 
-<a href="https://github.com/jorgeperezdelrey?tab=repositories"><picture>
-  <source media="(max-width: 760px)" srcset="assets/projects-compact.svg">
-  <img src="assets/projects.svg" width="100%" alt="01 / Portfolio · Selected projects · See all repositories on GitHub">
-</picture></a>
+<p>
+  <a href="https://github.com/jorgeperezdelrey?tab=repositories"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/projects-compact.svg">
+    <img src="assets/projects.svg" width="100%" alt="01 / Portfolio · Selected projects · See all repositories on GitHub">
+  </picture></a>
+</p>
 
-<a href="https://github.com/jorgeperezdelrey/terraform-docker-infrastructure"><picture>
-  <source media="(max-width: 760px)" srcset="assets/terraform-compact.svg">
-  <img src="assets/terraform.svg" width="100%" alt="Terraform + Docker · Five application containers and three monitoring containers. Prometheus evaluates four alerts. All 12 tasks survived the frontend upgrade. Open the repository.">
-</picture></a>
+<p>
+  <a href="https://github.com/jorgeperezdelrey/terraform-docker-infrastructure"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/terraform-compact.svg">
+    <img src="assets/terraform.svg" width="100%" alt="Terraform + Docker · Five application containers and three monitoring containers. Prometheus evaluates four alerts. All 12 tasks survived the frontend upgrade. Open the repository.">
+  </picture></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager"><img width="406" src="assets/project-board.webp" alt="Docker Compose Task Manager · A Kanban board with five services, live health checks and integration tests through Nginx."></a>
@@ -44,10 +50,12 @@ I started in IT support and backend development. Now I use Terraform, Docker and
 
 </details>
 
-<a href="https://jorgeperezdelrey.github.io/assets/Jorge-Perez-del-Rey-CV.pdf"><picture>
-  <source media="(max-width: 760px)" srcset="assets/experience-compact.svg">
-  <img src="assets/experience.svg" width="100%" alt="02 / Work history · Experience · View CV as PDF">
-</picture></a>
+<p>
+  <a href="https://jorgeperezdelrey.github.io/assets/Jorge-Perez-del-Rey-CV.pdf"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/experience-compact.svg">
+    <img src="assets/experience.svg" width="100%" alt="02 / Work history · Experience · View CV as PDF">
+  </picture></a>
+</p>
 
 **Cloud & Software Developer** · Overelec · Feb–May 2026<br>
 I built REST APIs, automated financial workflows in an ERP and optimised MySQL queries. I used Docker to give the team a consistent development environment.
@@ -55,10 +63,12 @@ I built REST APIs, automated financial workflows in an ERP and optimised MySQL q
 **IT Systems & Support Technician Intern** · Kualum Technologies · Mar–Jun 2025<br>
 I resolved L1/L2 support incidents, administered systems and deployed TCP/IP networks for business clients.
 
-<a href="https://jorgeperezdelrey.github.io/en.html#formacion"><picture>
-  <source media="(max-width: 760px)" srcset="assets/education-compact.svg">
-  <img src="assets/education.svg" width="100%" alt="03 / Studies · Education · View in portfolio">
-</picture></a>
+<p>
+  <a href="https://jorgeperezdelrey.github.io/en.html#formacion"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/education-compact.svg">
+    <img src="assets/education.svg" width="100%" alt="03 / Studies · Education · View in portfolio">
+  </picture></a>
+</p>
 
 **Professional Master’s in Cybersecurity Management, Ethical Hacking and Offensive Security**<br>
 EIP International Business School · Nov 2026–present
@@ -69,10 +79,12 @@ IES Arcipreste de Hita · 2025–2026
 **Higher Technician Diploma in Network Systems Administration (ASIR)**<br>
 IES Brianda de Mendoza · 2023–2025
 
-<a href="mailto:jorgemusin.2005@gmail.com"><picture>
-  <source media="(max-width: 760px)" srcset="assets/contact-compact.svg">
-  <img src="assets/contact.svg" width="100%" alt="04 / Contact · Let’s talk · Email Jorge">
-</picture></a>
+<p>
+  <a href="mailto:jorgemusin.2005@gmail.com"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/contact-compact.svg">
+    <img src="assets/contact.svg" width="100%" alt="04 / Contact · Let’s talk · Email Jorge">
+  </picture></a>
+</p>
 
 I’m looking for a junior role in DevOps, cloud or systems administration. [Email me](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/)
 
