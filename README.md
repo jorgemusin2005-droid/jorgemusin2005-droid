@@ -1,56 +1,79 @@
-![Jorge Pérez del Rey · Junior DevOps / Cloud & Systems · Linux, Terraform, Docker, Python and GitHub Actions](assets/banner.svg)
+<a href="https://jorgeperezdelrey.github.io/en.html"><picture>
+  <source media="(max-width: 760px)" srcset="assets/banner-compact.svg">
+  <img src="assets/banner.svg" width="100%" alt="Jorge Pérez del Rey · Junior DevOps / Cloud &amp; Systems · Open to work · Guadalajara, Spain · Linux, Docker, Python, GitHub Actions, PostgreSQL and Git">
+</picture></a>
 
-**Open to junior DevOps, cloud and systems roles** · Guadalajara, Spain
+I started in IT support and backend development. Now I use Terraform, Docker and Python to automate deployments and test how services recover after an update.
 
-[![Portfolio](assets/portfolio.svg)](https://jorgeperezdelrey.github.io/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jorgeperez2523/) [![Email](assets/email.svg)](mailto:jorgemusin.2005@gmail.com) [![View CV](assets/cv.svg)](CV.md)
+<p align="center">
+  <a href="https://jorgeperezdelrey.github.io/en.html"><img src="assets/portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="CV.md"><img src="assets/cv.svg" alt="View CV"></a>
+  <a href="https://www.linkedin.com/in/jorgeperez2523/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:jorgemusin.2005@gmail.com"><img src="assets/email.svg" alt="Email"></a>
+</p>
 
-I started in IT support, troubleshooting TCP/IP networks and resolving L1/L2 incidents. I later built REST APIs and optimised SQL queries. Now I use Terraform, Docker and Python to make deployments repeatable and check what happens when services restart.
+<a href="https://github.com/jorgeperezdelrey?tab=repositories"><picture>
+  <source media="(max-width: 760px)" srcset="assets/projects-compact.svg">
+  <img src="assets/projects.svg" width="100%" alt="01 / Portfolio · Selected projects · See all repositories on GitHub">
+</picture></a>
 
-## [Terraform + Docker infrastructure](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure)
+<a href="https://github.com/jorgeperezdelrey/terraform-docker-infrastructure"><picture>
+  <source media="(max-width: 760px)" srcset="assets/terraform-compact.svg">
+  <img src="assets/terraform.svg" width="100%" alt="Terraform + Docker · Five application containers and three monitoring containers. Prometheus evaluates four alerts. All 12 tasks survived the frontend upgrade. Open the repository.">
+</picture></a>
 
-I deployed a task board with **five application containers and three monitoring containers**. Prometheus evaluates four alerts, and [Grafana shows how the board recovered after a frontend update](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/grafana.png). A second Terraform plan proposed no changes. All 12 tasks survived the upgrade.
+<p align="center">
+  <a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager"><img width="406" src="assets/project-board.webp" alt="Docker Compose Task Manager · A Kanban board with five services, live health checks and integration tests through Nginx."></a>
+  <a href="https://github.com/jorgeperezdelrey/automated-infra-auditor"><img width="406" src="assets/project-audit.webp" alt="Linux &amp; Docker Auditor · A Python CLI checks six settings and reports missing evidence separately from failed checks."></a>
+  <a href="https://github.com/jorgeperezdelrey/hardened-mlops-pipeline"><img width="406" src="assets/project-mlops.webp" alt="Model &amp; Input Validation · An offline MLOps pipeline checks the model digest and validates each record before inference."></a>
+  <a href="https://github.com/jorgeperezdelrey/erp-obras-demo"><img width="406" src="assets/project-erp.webp" alt="Construction ERP · Four screens show estimates, project costs and supplier invoices with fictional data."></a>
+</p>
+
+<details>
+<summary><strong>Project walkthroughs, test results and CI runs</strong></summary>
 
 [![Docker deployment checked by GitHub Actions](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/actions/workflows/verify.yml)
 
-[Architecture](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure#architecture) · [Terraform code](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/infra/main.tf) · [20 test results](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/test-run.txt) · [Linux troubleshooting notes](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/linux-provider-lock.md)
+- **[Terraform + Docker](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure)** · A second Terraform plan proposed no changes. [Grafana](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/grafana.png) shows service recovery after the upgrade.<br>
+  [Architecture](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure#architecture) · [Terraform code](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/infra/main.tf) · [20 test results](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/test-run.txt) · [Linux troubleshooting notes](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/linux-provider-lock.md)
+- **[Docker Compose Task Manager](https://github.com/jorgeperezdelrey/docker-compose-task-manager)** · The API tests retry a request and check that stale edits return HTTP 409.<br>
+  [Kanban board](assets/board.jpg) · [CI runs](https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml)
+- **[Linux & Docker Auditor](https://github.com/jorgeperezdelrey/automated-infra-auditor)** · The sample flags one of six checks by design.<br>
+  [Example report](assets/audit.jpg) · [CI runs](https://github.com/jorgeperezdelrey/automated-infra-auditor/actions/workflows/devsecops.yml)
+- **[Model & Input Validation](https://github.com/jorgeperezdelrey/hardened-mlops-pipeline)** · The sample batch accepts one record and rejects two.<br>
+  [Batch results](assets/mlops.jpg) · [CI runs](https://github.com/jorgeperezdelrey/hardened-mlops-pipeline/actions/workflows/devsecops.yml)
+- **[Construction ERP](https://github.com/jorgeperezdelrey/erp-obras-demo)** · [Follow an estimate through to job costs, margins and supplier invoices](https://github.com/jorgeperezdelrey/erp-obras-demo/tree/main/docs/capturas).
 
-## More projects
+</details>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jorgeperezdelrey/automated-infra-auditor"><img width="100%" src="assets/audit.jpg" alt="Example report"/></a>
-      <p><strong><a href="https://github.com/jorgeperezdelrey/automated-infra-auditor">Linux & Docker auditor</a></strong></p>
-      <p>A Python CLI distinguishes missing evidence from failed controls. The sample flags one of six checks by design.</p>
-      <a href="assets/audit.jpg">Example report</a> · <a href="https://github.com/jorgeperezdelrey/automated-infra-auditor/actions/workflows/devsecops.yml">CI runs</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager"><img width="100%" src="assets/board.jpg" alt="Kanban board"/></a>
-      <p><strong><a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager">Docker Compose Task Manager</a></strong></p>
-      <p>The original task board. API tests retry a request and check that stale edits return HTTP 409.</p>
-      <a href="assets/board.jpg">Kanban board</a> · <a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml">CI runs</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jorgeperezdelrey/hardened-mlops-pipeline"><img width="100%" src="assets/mlops.jpg" alt="Batch results"/></a>
-      <p><strong><a href="https://github.com/jorgeperezdelrey/hardened-mlops-pipeline">Offline MLOps pipeline</a></strong></p>
-      <p>The pipeline checks the model digest before scoring. The sample batch accepts one record and rejects two.</p>
-      <a href="assets/mlops.jpg">Batch results</a> · <a href="https://github.com/jorgeperezdelrey/hardened-mlops-pipeline/actions/workflows/devsecops.yml">CI runs</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jorgeperezdelrey/erp-obras-demo"><img width="100%" src="assets/erp.jpg" alt="Visual walkthrough"/></a>
-      <p><strong><a href="https://github.com/jorgeperezdelrey/erp-obras-demo">Construction ERP</a></strong></p>
-      <p>Four screens follow an estimate through to job costs, margins and supplier invoices. All records are fictional.</p>
-      <a href="https://github.com/jorgeperezdelrey/erp-obras-demo/tree/main/docs/capturas">All four screenshots</a>
-    </td>
-  </tr>
-</table>
+<a href="https://jorgeperezdelrey.github.io/assets/Jorge-Perez-del-Rey-CV.pdf"><picture>
+  <source media="(max-width: 760px)" srcset="assets/experience-compact.svg">
+  <img src="assets/experience.svg" width="100%" alt="02 / Work history · Experience · View CV as PDF">
+</picture></a>
 
-## Education
+**Cloud & Software Developer** · Overelec · Feb–May 2026<br>
+I built REST APIs, automated financial workflows in an ERP and optimised MySQL queries. I used Docker to give the team a consistent development environment.
 
-- **Professional Master’s in Cybersecurity Management, Ethical Hacking and Offensive Security** · EIP International Business School · Nov 2026–present
-- **Specialisation Programme in Artificial Intelligence and Big Data** · IES Arcipreste de Hita · 2025–2026
-- **Higher Technician Diploma in Network Systems Administration (ASIR)** · IES Brianda de Mendoza · 2023–2025
+**IT Systems & Support Technician Intern** · Kualum Technologies · Mar–Jun 2025<br>
+I resolved L1/L2 support incidents, administered systems and deployed TCP/IP networks for business clients.
+
+<a href="https://jorgeperezdelrey.github.io/en.html#formacion"><picture>
+  <source media="(max-width: 760px)" srcset="assets/education-compact.svg">
+  <img src="assets/education.svg" width="100%" alt="03 / Studies · Education · View in portfolio">
+</picture></a>
+
+**Professional Master’s in Cybersecurity Management, Ethical Hacking and Offensive Security**<br>
+EIP International Business School · Nov 2026–present
+
+**Specialisation Programme in Artificial Intelligence and Big Data**<br>
+IES Arcipreste de Hita · 2025–2026
+
+**Higher Technician Diploma in Network Systems Administration (ASIR)**<br>
+IES Brianda de Mendoza · 2023–2025
+
+<a href="mailto:jorgemusin.2005@gmail.com"><picture>
+  <source media="(max-width: 760px)" srcset="assets/contact-compact.svg">
+  <img src="assets/contact.svg" width="100%" alt="04 / Contact · Let’s talk · Email Jorge">
+</picture></a>
+
+I’m looking for a junior role in DevOps, cloud or systems administration. [Email me](mailto:jorgemusin.2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/)
 
 **ES** · Busco un puesto junior en DevOps, cloud o sistemas. [Ver el portfolio en español](https://jorgeperezdelrey.github.io/#proyectos).
