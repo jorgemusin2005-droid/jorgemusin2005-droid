@@ -2,7 +2,7 @@
 
 **Open to junior roles in DevOps, cloud and systems** · Guadalajara, Spain
 
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jorgeperez2523/) [![Email](assets/email.svg)](mailto:jorgemusin.2005@gmail.com) [![View CV](assets/cv.svg)](CV.md)
+[![Portfolio](assets/portfolio.svg)](https://jorgemusin2005-droid.github.io/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jorgeperez2523/) [![Email](assets/email.svg)](mailto:jorgemusin.2005@gmail.com) [![View CV](assets/cv.svg)](CV.md)
 
 I started in IT support, resolving L1/L2 incidents and troubleshooting TCP/IP networks. I later worked on REST APIs and SQL queries. Today I use Docker Compose to run multi-service apps, GitHub Actions to test them and Python to automate Linux checks.
 
