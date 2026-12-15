@@ -26,6 +26,17 @@ I started in IT support and backend development. Now I use Terraform, Docker and
   </picture></a>
 </p>
 
+<p>
+  <a href="https://jorgeperezdelrey.github.io/active-directory/en.html"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/jorgeperezdelrey/jorgeperezdelrey/main/assets/active-directory-compact.svg">
+    <img src="assets/active-directory.svg" width="100%" alt="Active Directory Lab · Try five Windows support tickets in the browser, covering DNS, DHCP, Group Policy and file permissions.">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://jorgeperezdelrey.github.io/active-directory/en.html">Try the simulator</a> · <a href="https://jorgeperezdelrey.github.io/active-directory/">Simulador en español</a>
+</p>
+
 <p align="center">
   <a href="https://github.com/jorgeperezdelrey/docker-compose-task-manager"><img width="406" src="assets/project-board.webp" alt="Docker Compose Task Manager · A Kanban board with five services, live health checks and integration tests through Nginx."></a>
   <a href="https://github.com/jorgeperezdelrey/automated-infra-auditor"><img width="406" src="assets/project-audit.webp" alt="Linux &amp; Docker Auditor · A Python CLI checks six settings and reports missing evidence separately from failed checks."></a>
@@ -40,6 +51,8 @@ I started in IT support and backend development. Now I use Terraform, Docker and
 
 - **[Terraform + Docker](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure)** · A second Terraform plan proposed no changes. [Grafana](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/grafana.png) shows service recovery after the upgrade.<br>
   [Architecture](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure#architecture) · [Terraform code](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/infra/main.tf) · [20 test results](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/test-run.txt) · [Linux troubleshooting notes](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/linux-provider-lock.md)
+- **[Active Directory Lab](https://jorgeperezdelrey.github.io/active-directory/en.html)** · Compare share permissions with NTFS permissions to investigate why a sales user can read an order but cannot save it.<br>
+  [English simulator](https://jorgeperezdelrey.github.io/active-directory/en.html) · [Simulador en español](https://jorgeperezdelrey.github.io/active-directory/)
 - **[Docker Compose Task Manager](https://github.com/jorgeperezdelrey/docker-compose-task-manager)** · The API tests retry a request and check that stale edits return HTTP 409.<br>
   [Kanban board](assets/board.jpg) · [CI runs](https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml)
 - **[Linux & Docker Auditor](https://github.com/jorgeperezdelrey/automated-infra-auditor)** · The sample flags one of six checks by design.<br>
