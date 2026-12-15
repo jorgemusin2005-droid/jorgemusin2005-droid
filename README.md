@@ -34,7 +34,7 @@ I started in IT support and backend development. Now I use Terraform, Docker and
 </p>
 
 <p align="center">
-  <a href="https://jorgeperezdelrey.github.io/active-directory/en.html">Try the simulator</a> · <a href="https://jorgeperezdelrey.github.io/active-directory/">Simulador en español</a>
+  <a href="https://github.com/jorgeperezdelrey/active-directory-lab"><strong>Active Directory Lab on GitHub</strong></a> · <a href="https://jorgeperezdelrey.github.io/active-directory/en.html">Try the simulator</a> · <a href="https://jorgeperezdelrey.github.io/active-directory/">Simulador en español</a>
 </p>
 
 <p align="center">
@@ -51,8 +51,8 @@ I started in IT support and backend development. Now I use Terraform, Docker and
 
 - **[Terraform + Docker](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure)** · A second Terraform plan proposed no changes. [Grafana](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/grafana.png) shows service recovery after the upgrade.<br>
   [Architecture](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure#architecture) · [Terraform code](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/infra/main.tf) · [20 test results](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/test-run.txt) · [Linux troubleshooting notes](https://github.com/jorgeperezdelrey/terraform-docker-infrastructure/blob/main/docs/linux-provider-lock.md)
-- **[Active Directory Lab](https://jorgeperezdelrey.github.io/active-directory/en.html)** · Compare share permissions with NTFS permissions to investigate why a sales user can read an order but cannot save it.<br>
-  [English simulator](https://jorgeperezdelrey.github.io/active-directory/en.html) · [Simulador en español](https://jorgeperezdelrey.github.io/active-directory/)
+- **[Active Directory Lab](https://github.com/jorgeperezdelrey/active-directory-lab)** · Compare share permissions with NTFS permissions to investigate why a sales user can read an order but cannot save it.<br>
+  [PowerShell scripts](https://github.com/jorgeperezdelrey/active-directory-lab/tree/main/scripts) · [Test runs](https://github.com/jorgeperezdelrey/active-directory-lab/actions/workflows/check.yml) · [English simulator](https://jorgeperezdelrey.github.io/active-directory/en.html) · [Simulador en español](https://jorgeperezdelrey.github.io/active-directory/)
 - **[Docker Compose Task Manager](https://github.com/jorgeperezdelrey/docker-compose-task-manager)** · The API tests retry a request and check that stale edits return HTTP 409.<br>
   [Kanban board](assets/board.jpg) · [CI runs](https://github.com/jorgeperezdelrey/docker-compose-task-manager/actions/workflows/devsecops.yml)
 - **[Linux & Docker Auditor](https://github.com/jorgeperezdelrey/automated-infra-auditor)** · The sample flags one of six checks by design.<br>
